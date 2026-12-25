@@ -10,7 +10,7 @@
   - 📸 I love taking photos (Canon T7)
   - 🎧 Can't live without music (274k min. in 2024)
 
-Currently working on: Ratings System, Minesweeper
+Currently working on: NascarTracker
 
 
 ## 🌐 Socials:
