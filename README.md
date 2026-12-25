@@ -10,7 +10,9 @@
   - 📸 I love taking photos (Canon T7)
   - 🎧 Can't live without music (274k min. in 2024)
 
-Currently working on: NascarTracker
+Currently working on: 
+  - [NascarTracker](https://github.com/saul0106exe/NascarTracker)
+  - [littleURL](https://github.com/saul0106exe/littleURL)
 
 
 ## 🌐 Socials:
